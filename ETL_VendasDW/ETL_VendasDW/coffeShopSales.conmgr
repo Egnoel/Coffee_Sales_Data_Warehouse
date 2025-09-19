@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="coffeShopSales"
+  DTS:DTSID="{03D9D2A9-B32A-4FCD-9DF1-2A5B8F9CDA87}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=coffeShopSales;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-ETL_VendasDW-{03D9D2A9-B32A-4FCD-9DF1-2A5B8F9CDA87}localhost.coffeShopSales;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

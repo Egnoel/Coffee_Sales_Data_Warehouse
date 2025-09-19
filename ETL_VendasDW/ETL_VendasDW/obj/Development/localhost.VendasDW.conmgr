@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.VendasDW"
+  DTS:DTSID="{D0983BB1-0B24-400C-BA18-019B53139BA4}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=VendasDW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-ETL_VendasDW-{D0983BB1-0B24-400C-BA18-019B53139BA4}localhost.VendasDW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

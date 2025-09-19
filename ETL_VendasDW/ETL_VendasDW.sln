@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "ETL_VendasDW", "ETL_VendasDW\ETL_VendasDW.dtproj", "{A371D03C-2DF7-89B2-8AE5-B5568D8E6469}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A371D03C-2DF7-89B2-8AE5-B5568D8E6469}.Development|Default.ActiveCfg = Development
+		{A371D03C-2DF7-89B2-8AE5-B5568D8E6469}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {085D020B-EA55-4023-A329-70B3E3566E02}
+	EndGlobalSection
+EndGlobal
